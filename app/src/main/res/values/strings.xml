@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_description">Blocks the Instagram app, installing Instagram from the Play Store, and instagram.com in browsers. It only looks at the Play Store, browser address bars and which app is open. Nothing leaves your phone.</string>
+</resources>
